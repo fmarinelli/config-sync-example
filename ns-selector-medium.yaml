@@ -1,0 +1,9 @@
+kind: NamespaceSelector
+apiVersion: configmanagement.gke.io/v1
+metadata:
+  name: size-medium-selector
+spec:
+  mode: dynamic  
+  selector:
+    matchLabels:
+      size: medium

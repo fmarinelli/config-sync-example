@@ -1,0 +1,12 @@
+---
+apiVersion: v1
+kind: ResourceQuota
+metadata:
+  name: medium-quota
+  annotations:
+    configmanagement.gke.io/namespace-selector: size-medium-selector
+spec:
+  hard:
+    cpu: "2"
+    memory: 4Gi
+    pods: "5"
